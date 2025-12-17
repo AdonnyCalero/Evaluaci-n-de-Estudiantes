@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVALUACION ESTUDIANTE</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark text-white">
+
+    <div class="container">
+
+        <h1>EVALUACION ESTUDIANTE</h1>
+
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" name="formId1" id="txt_notas" placeholder="8, 4, 10, 6, 3, 9, 5, 7, 2" />
+            <label for="formId1">INGRESE LAS NOTAS DE LOS ESTUDIANTES</label>
+        </div>
+
+        <div class="d-grid gap-2">
+            <button type="button" name="" id="btn_calcular" class="btn btn-primary">
+                CALCULAR
+            </button>
+        </div>
+
+        <div class="d-grid gap-2 p-2">
+            <button
+                type="button"
+                name=""
+                id="btn_limpiar"
+                class="btn btn-danger"
+            >
+                LIMPIAR
+            </button>
+        </div>
+        
+
+        <div class="card bg-secondary">
+            <div class="card-body">
+                <p id="aprobados">Aprobados: 0</p>
+                <p id="supletorio">Supletorio: 0</p>
+                <p id="reprobados">Reprobados: 0</p>
+                <p id="promedio">Promedio del curso: 0</p>
+                <p id="estado">Estado del curso: -</p>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+    <script src="./public/js/notas.js"></script>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
